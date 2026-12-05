@@ -1,0 +1,6 @@
+{
+  "name": "PakSocialHub",
+  "description": "Connect. Share. Belong. A native Android social media platform combining feed posts, stories, vertical reels, real-time messaging, groups, and Gemini AI writing assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
